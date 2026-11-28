@@ -1,0 +1,18 @@
+/* Lullock's page: the canvas is the whole game, so the page itself
+   stays out of the way — dark, still, nothing to read but the dial. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #0d0f26;
+}
+
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  touch-action: none;
+  cursor: pointer;
+}
